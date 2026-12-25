@@ -16,7 +16,7 @@ Contact: lemontag73@gmail.com ·(https://www.linkedin.com/feed/)
 | 4 | Spin Up and Lock Down | Compute attack surface | [Keegan, Week 4](https://github.com/LemonTag/Chapter-4-Compute-Fundamentals/blob/main/README.md)| 
 | 5 | Network the Operative | Network segmentation | [Keegan, Week 5](https://github.com/LemonTag/Chapter-5-Virtual-Networking/blob/main/README.md) |
 | 6 | Bucket Looting | Storage exposure hunting |[Keegan, Week 6](https://github.com/LemonTag/Chapter-6-Storage-and-Secrets/blob/main/README.md) |
-| 7 | Find the Anomaly | Log analysis and KQL | coming, week 7 |
+| 7 | Find the Anomaly | Log analysis and KQL |[Keegan, Week 7](https://github.com/LemonTag/Chapter-7-Monitoring-and-Logs/blob/main/README.md)  | 
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
 | 9 | Score the Tenant | Cloud security posture | coming, week 9 |
 | 10 | The Breach (capstone) | Full incident investigation | coming, week 10 |
